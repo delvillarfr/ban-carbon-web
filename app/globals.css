@@ -58,6 +58,12 @@ section {
   width: var(--smokestack-width);
   aspect-ratio: 16/9;
   overflow: clip;
+  /* Fade the video's left and bottom edges into the gray background, so any
+     color-management difference (e.g. Safari on macOS) shows no seam. */
+  -webkit-mask-image: url('/smoke-mask.svg');
+  mask-image: url('/smoke-mask.svg');
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
 }
 
 .shift-right {
@@ -69,8 +75,6 @@ section {
 .smoke-video {
   height: 100%;
   width: auto;
-  filter: brightness(1);
-  transform: translateZ(0);
 }
 
 .background {

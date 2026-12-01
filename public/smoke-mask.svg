@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="none">
+  <!--
+    Alpha mask for the hero smoke video (1920x1080 frame).
+    Fades the left edge (15%) and the bottom edge (10%) into the gray page
+    background, except for a strip over the chimney (x 549-639 in the frame, strip spans x 533-655 with soft sides)
+    so the video chimney still meets the smokestack SVG below it.
+  -->
+  <defs>
+    <linearGradient id="left" x1="0" y1="0" x2="288" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="bottom" x1="0" y1="972" x2="0" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="chimney" x1="533" y1="0" x2="655" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.88" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="bottom-except-chimney" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080">
+      <rect width="1920" height="1080" fill="url(#bottom)"/>
+      <rect x="533" y="960" width="122" height="120" fill="url(#chimney)"/>
+    </mask>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#left)" mask="url(#bottom-except-chimney)"/>
+</svg>
