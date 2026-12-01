@@ -7,31 +7,8 @@
    viewBox="0 0 152.2 19"
    version="1.1"
    id="svg1"
-   sodipodi:docname="wordmark-dark.svg"
-   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
-     id="namedview1"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:document-units="mm"
-     inkscape:zoom="0.1857"
-     inkscape:cx="853.7"
-     inkscape:cy="635.6"
-     inkscape:window-width="1920"
-     inkscape:window-height="1017"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="svg1" />
   <defs
      id="defs1">
     <rect
@@ -145,91 +122,67 @@
   </defs>
   <g
      id="g1"
-     inkscape:export-filename="wordmark-dark-X.png"
-     inkscape:export-xdpi="500"
-     inkscape:export-ydpi="500"
      transform="translate(-240.3,-177.9)">
     <g
        id="layer1"
-       transform="translate(-56.63,-19.18)"
-       inkscape:export-filename="wordmark-dark-X.png"
-       inkscape:export-xdpi="500"
-       inkscape:export-ydpi="500">
+       transform="translate(-56.63,-19.18)">
       <g
          id="g67"
          transform="translate(42.84,22.85)">
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,110,1.741)"
+        <path
+           d="m -227.43,339.96 v -69.84 h 26.11 q 10.78,0 16.78,5.01 6.05,4.97 6.05,13.36 0,6 -3.14,9.75 -3.1,3.75 -8.58,5.44 v 0.1 q 6.09,0.84 10.27,4.97 4.21,4.12 4.21,11.58 0,8.9 -6.23,14.29 -6.19,5.35 -18.56,5.35 z m 10.32,-8.77 h 15.93 q 7.13,0 10.97,-2.76 3.89,-2.82 3.89,-8.16 0,-5.3 -3.8,-8.39 -3.75,-3.09 -10.68,-3.09 h -16.31 z m 0,-30.98 h 15.65 q 5.95,0 9.28,-2.86 3.38,-2.86 3.38,-7.78 0,-4.92 -3.38,-7.78 -3.33,-2.91 -9.28,-2.91 h -15.65 z"
            id="text2-8-7"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan19">B</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,214.6,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,110,1.741)"
+           aria-label="B" />
+        <path
+           d="m -227.43,339.96 v -69.84 h 26.11 q 10.78,0 16.78,5.01 6.05,4.97 6.05,13.36 0,6 -3.14,9.75 -3.1,3.75 -8.58,5.44 v 0.1 q 6.09,0.84 10.27,4.97 4.21,4.12 4.21,11.58 0,8.9 -6.23,14.29 -6.19,5.35 -18.56,5.35 z m 10.32,-8.77 h 15.93 q 7.13,0 10.97,-2.76 3.89,-2.82 3.89,-8.16 0,-5.3 -3.8,-8.39 -3.75,-3.09 -10.68,-3.09 h -16.31 z m 0,-30.98 h 15.65 q 5.95,0 9.28,-2.86 3.38,-2.86 3.38,-7.78 0,-4.92 -3.38,-7.78 -3.33,-2.91 -9.28,-2.91 h -15.65 z"
            id="text2-8-7-48"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-19);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan20">B</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,125.4,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,214.6,1.741)"
+           aria-label="B" />
+        <path
+           d="m -233.05,339.96 25.36,-69.84 h 12.56 l 25.17,69.84 h -11.3 l -6.18,-18.14 h -28.17 l -6.38,18.14 z m 20.58,-27 h 21.98 l -4.22,-12.38 q -1.41,-4.31 -3,-9.23 -1.59,-4.92 -3.66,-11.72 -2.1,6.8 -3.7,11.72 -1.59,4.92 -3.04,9.23 z"
            id="text2-8-7-1"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-7);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan21">A</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,182.6,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,125.4,1.741)"
+           aria-label="A" />
+        <path
+           d="m -233.05,339.96 25.36,-69.84 h 12.56 l 25.17,69.84 h -11.3 l -6.18,-18.14 h -28.17 l -6.38,18.14 z m 20.58,-27 h 21.98 l -4.22,-12.38 q -1.41,-4.31 -3,-9.23 -1.59,-4.92 -3.66,-11.72 -2.1,6.8 -3.7,11.72 -1.59,4.92 -3.04,9.23 z"
            id="text2-8-7-1-7"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-7-1);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan22">A</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,141.5,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,182.6,1.741)"
+           aria-label="A" />
+        <path
+           d="m -227.43,339.96 v -69.84 h 11.53 l 26.67,42.23 q 1.22,1.97 3.33,5.58 2.11,3.61 4.22,7.31 -0.14,-3.8 -0.23,-7.69 -0.1,-3.94 -0.1,-5.86 v -41.57 h 10.45 v 69.84 h -11.62 l -23.86,-37.74 q -1.45,-2.29 -4.22,-6.84 -2.72,-4.59 -6.19,-10.55 0.24,6.14 0.29,10.6 0.1,4.4 0.1,6.75 v 37.78 z"
            id="text2-8-7-8"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-8);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan23">N</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,247.5,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,141.5,1.741)"
+           aria-label="N" />
+        <path
+           d="m -227.43,339.96 v -69.84 h 11.53 l 26.67,42.23 q 1.22,1.97 3.33,5.58 2.11,3.61 4.22,7.31 -0.14,-3.8 -0.23,-7.69 -0.1,-3.94 -0.1,-5.86 v -41.57 h 10.45 v 69.84 h -11.62 l -23.86,-37.74 q -1.45,-2.29 -4.22,-6.84 -2.72,-4.59 -6.19,-10.55 0.24,6.14 0.29,10.6 0.1,4.4 0.1,6.75 v 37.78 z"
            id="text2-8-7-8-3"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-8-4);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan24">N</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,166.1,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,247.5,1.741)"
+           aria-label="N" />
+        <path
+           d="m -197.43,341.08 q -9.61,0 -16.97,-4.55 -7.35,-4.54 -11.48,-12.65 -4.12,-8.11 -4.12,-18.8 0,-10.78 4.12,-18.89 4.13,-8.1 11.44,-12.65 7.36,-4.55 17.01,-4.55 7.64,0 13.83,3 6.23,3 10.31,8.49 4.08,5.43 5.3,12.89 h -10.6 q -1.54,-7.13 -6.6,-10.97 -5.02,-3.89 -12.14,-3.89 -6.89,0 -11.86,3.32 -4.97,3.33 -7.69,9.33 -2.67,6 -2.67,13.92 0,7.92 2.67,13.88 2.67,5.95 7.64,9.28 5.02,3.33 11.91,3.33 7.07,0 12.09,-3.85 5.06,-3.84 6.7,-10.92 h 10.55 q -1.22,7.41 -5.3,12.89 -4.08,5.44 -10.31,8.44 -6.19,2.95 -13.83,2.95 z"
            id="text2-8-7-80"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-1);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan25">C</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,198.7,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,166.1,1.741)"
+           aria-label="C" />
+        <path
+           d="m -227.43,339.96 v -69.84 h 26.58 q 11.2,0 17.77,5.86 6.56,5.85 6.56,15.89 0,7.31 -3.75,12.46 -3.75,5.11 -10.27,7.46 l 15.1,28.17 h -11.72 l -13.92,-26.44 q -0.24,0 -0.47,0 h -15.47 v 26.44 z m 10.41,-35.3 h 15.75 q 6.75,0 10.59,-3.42 3.89,-3.47 3.89,-9.37 0,-5.91 -3.89,-9.33 -3.89,-3.42 -10.64,-3.42 h -15.7 z"
            id="text2-8-7-4-1"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-3-8);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan26">R</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,230.1,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,198.7,1.741)"
+           aria-label="R" />
+        <path
+           d="m -197.9,341.08 q -9.28,0 -16.54,-4.55 -7.27,-4.54 -11.44,-12.65 -4.12,-8.11 -4.12,-18.8 0,-10.73 4.12,-18.84 4.17,-8.15 11.44,-12.7 7.26,-4.55 16.54,-4.55 9.33,0 16.6,4.55 7.26,4.55 11.39,12.7 4.17,8.11 4.17,18.84 0,10.69 -4.17,18.8 -4.13,8.11 -11.39,12.65 -7.27,4.55 -16.6,4.55 z m 0,-9.51 q 6.05,0 10.97,-3.05 4.92,-3.09 7.83,-9 2.91,-5.95 2.91,-14.44 0,-8.53 -2.91,-14.48 -2.91,-5.95 -7.83,-9 -4.92,-3.09 -10.97,-3.09 -6,0 -10.92,3.09 -4.92,3.05 -7.83,9 -2.9,5.95 -2.9,14.48 0,8.49 2.9,14.44 2.91,5.91 7.83,9 4.92,3.05 10.92,3.05 z"
            id="text2-8-7-0-9"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-2-2);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan27">O</tspan></text>
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,230.1,1.741)"
+           aria-label="O" />
       </g>
     </g>
     <rect
@@ -238,97 +191,70 @@
        width="162.2"
        height="56.67"
        x="31.29"
-       y="66.5"
-       inkscape:export-filename="wordmark-dark-X.png"
-       inkscape:export-xdpi="500"
-       inkscape:export-ydpi="500" />
+       y="66.5" />
   </g>
   <g
-     id="g2"
-     inkscape:export-filename="wordmark-dark-google.png"
-     inkscape:export-xdpi="533.9"
-     inkscape:export-ydpi="533.9">
+     id="g2">
     <g
        id="layer1-2"
-       transform="translate(-92.91,-95.5)"
-       inkscape:export-filename="wordmark-dark-X.png"
-       inkscape:export-xdpi="500"
-       inkscape:export-ydpi="500">
+       transform="translate(-92.91,-95.5)">
       <g
          id="g67-8"
          transform="translate(42.84,22.85)">
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,110,1.741)"
+        <path
+           d="m -227.43,339.96 v -69.84 h 26.11 q 10.78,0 16.78,5.01 6.05,4.97 6.05,13.36 0,6 -3.14,9.75 -3.1,3.75 -8.58,5.44 v 0.1 q 6.09,0.84 10.27,4.97 4.21,4.12 4.21,11.58 0,8.9 -6.23,14.29 -6.19,5.35 -18.56,5.35 z m 10.32,-8.77 h 15.93 q 7.13,0 10.97,-2.76 3.89,-2.82 3.89,-8.16 0,-5.3 -3.8,-8.39 -3.75,-3.09 -10.68,-3.09 h -16.31 z m 0,-30.98 h 15.65 q 5.95,0 9.28,-2.86 3.38,-2.86 3.38,-7.78 0,-4.92 -3.38,-7.78 -3.33,-2.91 -9.28,-2.91 h -15.65 z"
            id="text2-8-7-4"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-0);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan28">B</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,214.6,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,110,1.741)"
+           aria-label="B" />
+        <path
+           d="m -227.43,339.96 v -69.84 h 26.11 q 10.78,0 16.78,5.01 6.05,4.97 6.05,13.36 0,6 -3.14,9.75 -3.1,3.75 -8.58,5.44 v 0.1 q 6.09,0.84 10.27,4.97 4.21,4.12 4.21,11.58 0,8.9 -6.23,14.29 -6.19,5.35 -18.56,5.35 z m 10.32,-8.77 h 15.93 q 7.13,0 10.97,-2.76 3.89,-2.82 3.89,-8.16 0,-5.3 -3.8,-8.39 -3.75,-3.09 -10.68,-3.09 h -16.31 z m 0,-30.98 h 15.65 q 5.95,0 9.28,-2.86 3.38,-2.86 3.38,-7.78 0,-4.92 -3.38,-7.78 -3.33,-2.91 -9.28,-2.91 h -15.65 z"
            id="text2-8-7-48-7"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-19-8);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan29">B</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,125.4,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,214.6,1.741)"
+           aria-label="B" />
+        <path
+           d="m -233.05,339.96 25.36,-69.84 h 12.56 l 25.17,69.84 h -11.3 l -6.18,-18.14 h -28.17 l -6.38,18.14 z m 20.58,-27 h 21.98 l -4.22,-12.38 q -1.41,-4.31 -3,-9.23 -1.59,-4.92 -3.66,-11.72 -2.1,6.8 -3.7,11.72 -1.59,4.92 -3.04,9.23 z"
            id="text2-8-7-1-2"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-7-5);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan30">A</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,182.6,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,125.4,1.741)"
+           aria-label="A" />
+        <path
+           d="m -233.05,339.96 25.36,-69.84 h 12.56 l 25.17,69.84 h -11.3 l -6.18,-18.14 h -28.17 l -6.38,18.14 z m 20.58,-27 h 21.98 l -4.22,-12.38 q -1.41,-4.31 -3,-9.23 -1.59,-4.92 -3.66,-11.72 -2.1,6.8 -3.7,11.72 -1.59,4.92 -3.04,9.23 z"
            id="text2-8-7-1-7-4"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-7-1-0);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan31">A</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,141.5,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,182.6,1.741)"
+           aria-label="A" />
+        <path
+           d="m -227.43,339.96 v -69.84 h 11.53 l 26.67,42.23 q 1.22,1.97 3.33,5.58 2.11,3.61 4.22,7.31 -0.14,-3.8 -0.23,-7.69 -0.1,-3.94 -0.1,-5.86 v -41.57 h 10.45 v 69.84 h -11.62 l -23.86,-37.74 q -1.45,-2.29 -4.22,-6.84 -2.72,-4.59 -6.19,-10.55 0.24,6.14 0.29,10.6 0.1,4.4 0.1,6.75 v 37.78 z"
            id="text2-8-7-8-0"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-8-6);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan32">N</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,247.5,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,141.5,1.741)"
+           aria-label="N" />
+        <path
+           d="m -227.43,339.96 v -69.84 h 11.53 l 26.67,42.23 q 1.22,1.97 3.33,5.58 2.11,3.61 4.22,7.31 -0.14,-3.8 -0.23,-7.69 -0.1,-3.94 -0.1,-5.86 v -41.57 h 10.45 v 69.84 h -11.62 l -23.86,-37.74 q -1.45,-2.29 -4.22,-6.84 -2.72,-4.59 -6.19,-10.55 0.24,6.14 0.29,10.6 0.1,4.4 0.1,6.75 v 37.78 z"
            id="text2-8-7-8-3-6"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-8-4-4);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan33">N</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,166.1,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,247.5,1.741)"
+           aria-label="N" />
+        <path
+           d="m -197.43,341.08 q -9.61,0 -16.97,-4.55 -7.35,-4.54 -11.48,-12.65 -4.12,-8.11 -4.12,-18.8 0,-10.78 4.12,-18.89 4.13,-8.1 11.44,-12.65 7.36,-4.55 17.01,-4.55 7.64,0 13.83,3 6.23,3 10.31,8.49 4.08,5.43 5.3,12.89 h -10.6 q -1.54,-7.13 -6.6,-10.97 -5.02,-3.89 -12.14,-3.89 -6.89,0 -11.86,3.32 -4.97,3.33 -7.69,9.33 -2.67,6 -2.67,13.92 0,7.92 2.67,13.88 2.67,5.95 7.64,9.28 5.02,3.33 11.91,3.33 7.07,0 12.09,-3.85 5.06,-3.84 6.7,-10.92 h 10.55 q -1.22,7.41 -5.3,12.89 -4.08,5.44 -10.31,8.44 -6.19,2.95 -13.83,2.95 z"
            id="text2-8-7-80-2"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-1-6);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan34">C</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,198.7,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,166.1,1.741)"
+           aria-label="C" />
+        <path
+           d="m -227.43,339.96 v -69.84 h 26.58 q 11.2,0 17.77,5.86 6.56,5.85 6.56,15.89 0,7.31 -3.75,12.46 -3.75,5.11 -10.27,7.46 l 15.1,28.17 h -11.72 l -13.92,-26.44 q -0.24,0 -0.47,0 h -15.47 v 26.44 z m 10.41,-35.3 h 15.75 q 6.75,0 10.59,-3.42 3.89,-3.47 3.89,-9.37 0,-5.91 -3.89,-9.33 -3.89,-3.42 -10.64,-3.42 h -15.7 z"
            id="text2-8-7-4-1-9"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-3-8-2);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan35">R</tspan></text>
-        <text
-           xml:space="preserve"
-           transform="matrix(0.2636,0,0,0.2636,230.1,1.741)"
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,198.7,1.741)"
+           aria-label="R" />
+        <path
+           d="m -197.9,341.08 q -9.28,0 -16.54,-4.55 -7.27,-4.54 -11.44,-12.65 -4.12,-8.11 -4.12,-18.8 0,-10.73 4.12,-18.84 4.17,-8.15 11.44,-12.7 7.26,-4.55 16.54,-4.55 9.33,0 16.6,4.55 7.26,4.55 11.39,12.7 4.17,8.11 4.17,18.84 0,10.69 -4.17,18.8 -4.13,8.11 -11.39,12.65 -7.27,4.55 -16.6,4.55 z m 0,-9.51 q 6.05,0 10.97,-3.05 4.92,-3.09 7.83,-9 2.91,-5.95 2.91,-14.44 0,-8.53 -2.91,-14.48 -2.91,-5.95 -7.83,-9 -4.92,-3.09 -10.97,-3.09 -6,0 -10.92,3.09 -4.92,3.05 -7.83,9 -2.9,5.95 -2.9,14.48 0,8.49 2.9,14.44 2.91,5.91 7.83,9 4.92,3.05 10.92,3.05 z"
            id="text2-8-7-0-9-9"
-           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-9-8-2-2-5);display:inline;fill:#000000;stroke-width:6.0472"><tspan
-             x="-233.8"
-             y="340"
-             id="tspan36">O</tspan></text>
+           style="font-weight:500;font-size:95.9945px;font-family:'Inter Display';-inkscape-font-specification:'Inter Display, Medium';white-space:pre;stroke-width:6.0472"
+           transform="matrix(0.2636,0,0,0.2636,230.1,1.741)"
+           aria-label="O" />
       </g>
     </g>
     <rect
@@ -337,9 +263,6 @@
        width="152.2"
        height="62.8"
        x="-0.0201"
-       y="-21.9"
-       inkscape:export-filename="wordmark-dark-X.png"
-       inkscape:export-xdpi="509.3"
-       inkscape:export-ydpi="509.3" />
+       y="-21.9" />
   </g>
 </svg>
